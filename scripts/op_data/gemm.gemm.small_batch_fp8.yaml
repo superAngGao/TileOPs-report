@@ -28,8 +28,9 @@ kernel_last_pr_url: null
 kernel_last_pr_author: null
 kernel_last_pr_title: null
 test_status:
-  last_run: null
+  last_run: '2026-11-30'
   passed: null
   errors: []
-last_updated: '2026-11-30T01:45:46Z'
-updated_by: bootstrap
+  status: missing
+last_updated: '2026-11-30T03:07:51Z'
+updated_by: nightly-auto
