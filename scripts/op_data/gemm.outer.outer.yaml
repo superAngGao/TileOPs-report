@@ -9,7 +9,7 @@ files:
   op: []
   tests: []
   bench: []
-files_last_scanned: '2026-12-07T01:40:08Z'
+files_last_scanned: '2026-12-14T08:51:20Z'
 func_score: null
 func_score_notes: ''
 func_score_updated: null
@@ -28,14 +28,8 @@ kernel_last_pr_url: null
 kernel_last_pr_author: null
 kernel_last_pr_title: null
 test_status:
-  last_run: '2026-12-13'
+  last_run: null
   passed: null
   errors: []
-  status: missing
-last_updated: '2026-12-13T09:25:38Z'
-updated_by: nightly-auto
-bench_status:
-  last_run: '2026-12-13'
-  status: missing
-  ratio: null
-  details: []
+last_updated: '2026-12-14T08:51:20Z'
+updated_by: bootstrap
